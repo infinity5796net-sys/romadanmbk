@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<title>রমজানের বিশেষ দোয়া</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- Open Graph -->
+<meta property="og:title" content="🌙 রমজানের একটি বিশেষ দোয়া">
+<meta property="og:description" content="এই দোয়াটি শেয়ার করার মাধ্যমে অন্যরাও উপকৃত হোক।">
+<meta property="og:image" content="https://i.ibb.co/YOUR-RAMADAN-THUMB.jpg">
+<meta property="og:type" content="website">
+
+<style>
+:root{
+ --bg:#071b13;
+ --card:#0f2e22;
+ --accent:#2ecc71;
+ --gold:#f1c40f;
+ --text:#eafaf1;
+ --muted:#9fbfb2;
+}
+body{
+ margin:0;
+ font-family:Segoe UI,Arial;
+ background:radial-gradient(circle at top,#0d3b2a,#04140d);
+ color:var(--text);
+ text-align:center;
+}
+.container{padding:22px}
+.box{
+ background:linear-gradient(145deg,#0f2e22,#0b241a);
+ border-radius:20px;
+ padding:26px;
+ margin-top:25px;
+ box-shadow:0 18px 45px rgba(0,0,0,.5);
+ border:1px solid rgba(255,255,255,.06);
+}
+h2,h3{margin-top:0}
+p{color:var(--muted);font-size:15px;line-height:1.7}
+button{
+ background:linear-gradient(135deg,#2ecc71,#27ae60);
+ box-shadow:0 12px 30px rgba(46,204,113,.35);
+ color:#fff;
+ border:none;
+ padding:15px;
+ font-size:16px;
+ border-radius:10px;
+ width:100%;
+ font-weight:600;
+ letter-spacing:.4px;
+ cursor:pointer;
+}
+button:active{transform:scale(.97)}
+.progress{
+ height:20px;
+ background:#102820;
+ border-radius:30px;
+ overflow:hidden;
+ margin:16px 0;
+}
+.progress div{
+ height:100%;
+ width:0%;
+ background:linear-gradient(90deg,#f1c40f,#2ecc71);
+ box-shadow:0 0 14px rgba(241,196,15,.6);
+ transition:.4s;
+}
+.lock{
+ background:rgba(0,0,0,.25);
+ border:1px dashed rgba(255,255,255,.15);
+ padding:14px;
+ border-radius:12px;
+ margin-bottom:14px;
+ font-size:14px;
+}
+.ad{
+ margin:18px 0;
+ padding:14px;
+ border-radius:14px;
+ background:rgba(255,255,255,.03);
+ border:1px solid rgba(255,255,255,.08);
+ font-size:13px;
+ color:#aaa;
+}
+.hidden{display:none}
+</style>
+</head>
+
+<body>
+
+<!-- ===== POP UNDER AD (ADSTERRA POP UNDER) ===== -->
+<!--<script src="https://recollectsideway.com/9c/e1/71/9ce171789c085d967213522697b1c4dd.js"></script>-->
+
+<div class="container">
+
+<!-- ===== SOCIAL BAR AD ===== -->
+<div class="ad"><script src="https://recollectsideway.com/5d/f8/1c/5df81c6bdcea82d89b0c885dbd5b27a3.js"></script></div>
+
+<!-- STEP 1 -->
+<div id="step1" class="box">
+<h2>🌙 রমজানের বিশেষ দোয়া</h2>
+<p>
+এই দোয়াটি আমাদের আত্মশুদ্ধি ও ক্ষমা প্রার্থনার জন্য অত্যন্ত গুরুত্বপূর্ণ।  
+আপনি চাইলে এটি অন্যদের মাঝেও ছড়িয়ে দিতে পারেন।
+</p>
+<button onclick="goStep2()">দোয়া দেখতে এগিয়ে যান</button>
+
+<!-- DIRECT AD -->
+<div class="ad">https://shorter.me/cwEA3</div>
+</div>
+
+<!-- STEP 2 -->
+<div id="step2" class="box hidden">
+<h3>🤍 দোয়া শেয়ার করুন</h3>
+<div class="lock">
+এই দোয়াটি আরও মানুষের কাছে পৌঁছাতে  
+<strong>৩ জন বন্ধুকে</strong> শেয়ার করুন
+</div>
+
+<div class="progress"><div id="bar"></div></div>
+<p id="count">0 / 3 শেয়ার সম্পন্ন</p>
+
+<button onclick="share()">Messenger এ শেয়ার করুন</button>
+
+<!-- POP AD -->
+<div class="ad">POP AD HERE</div>
+</div>
+
+<!-- STEP 3 -->
+<div id="step3" class="box hidden">
+<h2>🤲 রমজানের দোয়া</h2>
+<p style="font-size:17px;color:#fff">
+اللّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ العَفْوَ فَاعْفُ عَنِّي
+</p>
+<p>
+হে আল্লাহ, আপনি ক্ষমাশীল—ক্ষমা করতে ভালোবাসেন।  
+আমাদের সবাইকে ক্ষমা করুন।
+</p>
+<p style="color:var(--gold)">🌙 আমিন 🌙</p>
+
+<!-- DIRECT AD -->
+<div class="ad">https://shorter.me/cwEA3</div>
+</div>
+
+</div>
+
+<script>
+let shared=0;
+function goStep2(){
+ document.getElementById("step1").classList.add("hidden");
+ document.getElementById("step2").classList.remove("hidden");
+}
+function share(){
+ let url=encodeURIComponent(window.location.href);
+ window.open(
+ "https://www.facebook.com/dialog/send?link="+url+
+ "&app_id=123456789&redirect_uri="+url,
+ "_blank"
+ );
+ shared++;
+ if(shared>3) shared=3;
+ document.getElementById("bar").style.width=(shared*33)+"%";
+ document.getElementById("count").innerText=shared+" / 3 শেয়ার সম্পন্ন";
+ if(shared>=3){
+   setTimeout(()=>{
+     document.getElementById("step2").classList.add("hidden");
+     document.getElementById("step3").classList.remove("hidden");
+   },900);
+ }
+}
+</script>
+
+</body>
+  </html>
